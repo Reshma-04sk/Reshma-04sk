@@ -66,7 +66,33 @@ I strongly believe in **learning by building real-world projects**.
 
 ---
 
-## 🚀 Featured Project
+## 🚀 Featured Projects
+
+### 🔌 SILICON / Hardware Explorer
+
+<a href="https://boardview-gray.vercel.app"><img src="https://raw.githubusercontent.com/Reshma-04sk/boardview/main/docs/images/hero.jpg" alt="SILICON: a 3D Raspberry Pi Zero above the site title" width="100%"/></a>
+
+An interactive **3D scroll story** that assembles a working IoT system from real electronics, where my ECE and software sides meet.
+
+**[▶ Live site](https://boardview-gray.vercel.app)** · **[Source code](https://github.com/Reshma-04sk/boardview)**
+
+**Tech Stack**
+
+- Next.js & React
+- TypeScript
+- Three.js (React Three Fiber)
+- GSAP
+- Tailwind CSS
+- Playwright & Vitest
+
+**Features**
+
+- Ten chapters, from a single GPIO pin to the cloud
+- 3D library of 32 parts with pinouts, specs, circuits and code
+- X-ray teardown, live sensor readouts and animated wiring
+- Side-by-side board comparison
+
+---
 
 ### 📋 Akira PM
 
